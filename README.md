@@ -32,6 +32,7 @@ A collection of awesome study resources for learners of Finnish
 - [Puhekieli vs kirjakieli](https://saunaspeak.com/puhekieli-vs-kirjakieli) - Spoken and written Finnish compared, and which forms to use or only recognise.
 - [Spoken Finnish forms](https://saunaspeak.com/puhekieli) - The common puhekieli short forms, each with the written word it stands for.
 - [Decode spoken Finnish](https://saunaspeak.com/decode) - Paste a line you heard and see the written form, with the rule behind every change.
+- [Suomeks](https://suomeks.com/) - Spoken Finnish course app for iPhone and Android, with the written form under every spoken line. Free to start, then a subscription.
 
 ## Listening
 
