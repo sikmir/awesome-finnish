@@ -26,6 +26,7 @@ A collection of awesome study resources for learners of Finnish
 - [Most Common Finnish Words](https://suomispeak.speaklangs.com/most-common-finnish-words.html) - The most frequent Finnish words, each with a picture and native audio.
 - [Finnish Vocabulary Test](https://suomispeak.speaklangs.com/finnish-vocabulary-test.html) - Estimate your Finnish vocabulary size and CEFR level in two minutes.
 - [Finnish Picture Dictionary](https://suomispeak.speaklangs.com/finnish-picture-dictionary.html) - Tap objects in the rooms of a Finnish home to hear the words.
+- [lingoXpress](https://www.lingoxpress.com/learn-finnish/games) - Free browser games for Finnish vocabulary and spelling, such as crosswords, hangman and Pac-Lingo.
 
 ## Spoken Finnish
 
